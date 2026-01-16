@@ -1,0 +1,54 @@
+/* document ovierview width */
+
+.editor-list-view-sidebar {
+    width: 200px;
+}
+
+/* notice pop-up */
+#editor > div > div.components-snackbar-list.components-editor-notices__snackbar > div > div > div {
+    display: none;
+}
+
+
+/* Macke post type - admin gallery uploaderand preview */
+#gallery-preview {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+#gallery-preview li {
+    list-style: none;
+    border: 1px solid #ccc;
+    padding: 2px;
+    position: relative;
+    width: 100px; /* fixed width to match thumbnail */
+    height: 100px; /* fixed height to match thumbnail */
+    overflow: hidden;
+}
+
+#gallery-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Remove button inside the image */
+.remove-image {
+    position: absolute;
+    top: 2px;
+    right: 2px;
+    font-weight: bold;
+    font-size: 20px; /* bigger */
+    color: white;
+    background: #8b1c1e; /* semi-transparent red */
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    line-height: 19px;
+    text-align: center;
+    cursor: pointer;
+    z-index: 10;
+}

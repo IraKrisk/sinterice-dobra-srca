@@ -1,0 +1,42 @@
+<?php
+/**
+ * The template for displaying 404 pages (not found).
+ *
+ * @link https://codex.wordpress.org/Creating_an_Error_404_Page
+ *
+ * @package Astra
+ * @since 1.0.0
+ */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // Exit if accessed directly.
+}
+
+get_header(); ?>
+
+<?php if ( astra_page_layout() === 'left-sidebar' ) { ?>
+
+	<?php get_sidebar(); ?>
+
+<?php } ?>
+
+	<div id="primary" <?php astra_primary_class(); ?>>
+
+		<?php astra_primary_content_top(); ?>
+
+		<div class="custom-404">
+			<h1>Ups! Ova stranica ne postoji.</h1>
+			<p>Mo&#382;da je obrisana ili nikad nije ni postojala. <a href="https://sintericedobrasrca.hr/">Vrati se na po&#269;etnu</a>.</p>
+    	</div>
+
+		<?php astra_primary_content_bottom(); ?>
+
+	</div><!-- #primary -->
+
+<?php if ( astra_page_layout() === 'right-sidebar' ) { ?>
+
+	<?php get_sidebar(); ?>
+
+<?php } ?>
+
+<?php get_footer(); ?>
